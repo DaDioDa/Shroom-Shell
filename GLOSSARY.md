@@ -34,6 +34,10 @@ _Avoid_: loop、job、任務
 **Discovery**:
 對 Region 內的每個 Grid Cell 跑 Quiet Giant Search 的 Batch，把答案是「是」的範圍顯示出來。要不要把某個範圍收成 Waypoint，由使用者自己決定。
 
+**Point Result**:
+Batch 跑完一個點後，那個功能給的答案。Quiet Giant Search 的答案是「是／不是／無法判斷」加上原因；Postcard Check 的答案是 Postcard Mushroom「找到／沒找到／沒讀完」，找到時附種類與 Participant Count。Target Search 沒有 Point Result，它的結果就是那個點找到的 Sighting。
+_Avoid_: outcome、verdict（verdict 是 bot 輸出裡的欄位）
+
 ### 功能
 
 **Postcard Mushroom**:

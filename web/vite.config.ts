@@ -6,7 +6,8 @@ const apiPort = process.env.PORT ?? "3001";
 export default defineConfig({
   plugins: [react()],
   server: {
-    host: "127.0.0.1",
+    host: true,
+    allowedHosts: [".ts.net"],
     proxy: { "/api": `http://127.0.0.1:${apiPort}` },
   },
 });
